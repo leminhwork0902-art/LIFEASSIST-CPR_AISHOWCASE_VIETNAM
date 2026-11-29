@@ -34,18 +34,9 @@
 
 ## Submission Materials
 
-**WAICY 2026 — AI Showcase** · **Pending Results: WAICY 2026**
-
 | Item | Link |
 | :--- | :--- |
-| 📝 **Description & AI Usage** | [PASTE_DESCRIPTION_AND_AI_USAGE_LINK_HERE](PASTE_DESCRIPTION_AND_AI_USAGE_LINK_HERE) |
-| 🎬 **Demo Video** | [PASTE_DEMO_VIDEO_LINK_HERE](PASTE_DEMO_VIDEO_LINK_HERE) |
-| 🎤 **Presentation Video** | [PASTE_PRESENTATION_VIDEO_LINK_HERE](PASTE_PRESENTATION_VIDEO_LINK_HERE) |
-| 📎 **Additional Materials** | [Google Doc](https://docs.google.com/document/d/1dQWqOfxhNLPFBkVKDl3cy8mf6JskBu6ZNnNfqHjQKkU/edit?usp=sharing) |
-| 🌐 **Live Demo** | [lifeassist-cpr-pi.vercel.app](https://lifeassist-cpr-pi.vercel.app/) |
-| 🏁 **Status** | ⏳ **Pending Results: WAICY 2026** |
-
-<!-- Before publishing, search this file for "PASTE_" and replace each placeholder with the real link. -->
+| 📁 **Submission Folder** | [Google Drive Folder](https://drive.google.com/drive/folders/1c0rovH6KZfwTVW8XOB-9yaNvNidXU77b?usp=sharing) |
 
 ---
 
